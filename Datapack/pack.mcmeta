@@ -1,16 +1,16 @@
 {
   "pack": {
     "description": "Adds small vanilla-like structures",
-    "pack_format": 121.0,
+    "pack_format": 129,
     "min_format": 88,
-    "max_format": 121.0
+    "max_format": 129
   },
   "overlays": {
     "entries": [
       {
         "directory": "overlay_26_3",
         "min_format": 121,
-        "max_format": 121
+        "max_format": 129
       }
     ]
   }

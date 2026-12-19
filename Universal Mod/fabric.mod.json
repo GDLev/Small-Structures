@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "small_structures",
-  "version": "0.6+1.21.9-26.3+UNIVERSAL",
+  "version": "0.7+1.21.9-26.4+UNIVERSAL",
   "name": "Small Structures",
   "description": "Adds small vanilla-like structures",
   "authors": ["GDLev"],
@@ -14,7 +14,7 @@
   "icon": "pack.png",
   "environment": "*",
   "depends": {
-    "fabric-resource-loader-v0": "*"
+    "fabric-resource-loader-v1": "*"
   },
   "custom" : {
     "modmenu" : {

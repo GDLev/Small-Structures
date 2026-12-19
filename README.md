@@ -1,6 +1,6 @@
-[![2,686 downloads across all platforms](https://www.modpackindex.com/badge/mod/107712/small-structures/downloads.svg)](https://www.modpackindex.com/mod/107712/small-structures)
-[![Supports Minecraft 1.21.9 – 26.3](https://www.modpackindex.com/badge/mod/107712/small-structures/version.svg?color=red)](https://www.modpackindex.com/mod/107712/small-structures)
-[![Used in 2 modpacks on Modpack Index](https://www.modpackindex.com/badge/mod/107712/small-structures/modpacks.svg)](https://www.modpackindex.com/mod/107712/small-structures)
+[![Downloads across all platforms](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.modpackindex.com%2Fapi%2Fv1%2Fmod%2F107712&query=%24.data.download_count&label=Downloads&color=3a9e4b)](https://modrinth.com/datapack/small-structures/versions)
+[![Supports Minecraft 1.21.9 – 26.4](https://img.shields.io/badge/Minecraft-1.21.9%20%E2%80%93%2026.4-red)](#-compatibility)
+[![Modpacks using Small Structures](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.modpackindex.com%2Fapi%2Fv1%2Fmod%2F107712%2Fmodpacks&query=%24.meta.total&label=Modpacks&color=5e6dad)](https://modrinth.com/datapack/small-structures)
 
 # Small Structures
 
